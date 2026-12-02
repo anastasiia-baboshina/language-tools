@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.65
+
+### Patch Changes
+
+-   feat: support tsrs ([#3214](https://github.com/sveltejs/language-tools/pull/3214))
+
 ## 0.7.64
 
 ### Patch Changes
